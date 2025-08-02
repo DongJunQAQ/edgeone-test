@@ -13,11 +13,11 @@ export const WelcomeMessage = ({
     <div className="flex items-center justify-center min-h-[50vh]">
       <div className="max-w-3xl px-4 mx-auto text-center">
         <h2 className="mb-2 text-2xl font-semibold text-gray-800">
-          {t('DeepSeek 671B on the Edge')}
+          {t('DongJun AI 助手')}
         </h2>
         <p className="text-gray-600">
           {t(
-            'EdgeOne AI is transforming user experience and operational efficiency by performing AI computations closer to end-users, ensuring ultra-low latency and consistently high performance.'
+            '欢迎使用'
           )}
         </p>
 
